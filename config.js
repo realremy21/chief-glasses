@@ -16,7 +16,7 @@ window.CHIEF_CONFIG = {
   // Make up a long random topic name for live updates (https://ntfy.sh).
   // Letters, numbers, and dashes. Anyone who knows it can post to it.
   // Do not keep the placeholder, and do not use a short or famous name.
-  ntfyTopic: "YOUR_NTFY_TOPIC",
+  ntfyTopic: "chief-muse-b45a85a044a46c1123e5c987",
 
   // Leave this unless you run your own ntfy server.
   ntfyServer: "https://ntfy.sh",
@@ -34,5 +34,5 @@ window.CHIEF_CONFIG = {
   timeZone: "",
 
   // Label used on incoming replies.
-  assistantName: "Chief",
+  assistantName: "Muse",
 };
