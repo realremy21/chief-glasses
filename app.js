@@ -177,6 +177,10 @@
   const bytesToB64 = (b) => { let s = ''; for (const x of new Uint8Array(b)) s += String.fromCharCode(x); return btoa(s); };
   let keyRec = null; // {salt, iter, key}
   async function pbkdf2(pass, salt, iter) {
+    // Forgiving entry: the glasses keyboard capitalizes the first word and
+    // can add extra spaces. The feed was encrypted with the normalized form,
+    // so any casing/spacing of the same words derives the same key.
+    pass = String(pass).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim().replace(/\s+/g, ' ');
     const base = await crypto.subtle.importKey('raw', enc.encode(pass), 'PBKDF2', false, ['deriveKey']);
     return crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: b64ToBytes(salt), iterations: iter },
       base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
