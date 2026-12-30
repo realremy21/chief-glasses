@@ -572,5 +572,16 @@ AI Generated</description>
     <pubDate>Tue, 29 Dec 2026 14:45:00 +0000</pubDate>
     <itunes:duration>1604</itunes:duration>
   </item>
+  <item>
+    <title>The Sun Never Sets — The Rules Land, the Resin Lands, and Santa Holds On By Fifteen Points</title>
+    <description>Episode 55 for Wednesday, December 30, 2026. Petra grades yesterday's predictions on air, Muse interviews tomorrow's Jeremy about his return-to-work day, the Colorado plug-in solar rules decision lands, and a Wednesday morning update: the Stripe payout landed, Dilan's four hundred dollars was paid, the DI resin is stuck on payment revision, and a Next Insurance payment failed.
+
+AI Generated</description>
+    <enclosure url="https://realremy21.github.io/chief-glasses/ep/2026-12-30.mp3" length="16450820" type="audio/mpeg"/>
+    <itunes:image href="https://realremy21.github.io/chief-glasses/art/ep-2026-12-30.jpg"/>
+    <guid isPermaLink="false">ep-697f6eec-0b73-4981-aea7-ea6da0f7e75f</guid>
+    <pubDate>Wed, 30 Dec 2026 14:45:00 +0000</pubDate>
+    <itunes:duration>1643</itunes:duration>
+  </item>
 </channel>
 </rss>
